@@ -19,4 +19,4 @@
 * ユーザー情報変更。<br>
 * パスワードの変更。<br>
 * メールアドレスの変更。<br>
-#[データベース 定義]:<br>(https://github.com/nguyenvanthuan1993/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%28Nguyen-Van-Thuan%29)
+#[データベース 定義](https://github.com/nguyenvanthuan1993/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%28Nguyen-Van-Thuan%29)
